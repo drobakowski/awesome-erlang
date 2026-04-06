@@ -40,6 +40,7 @@ A curated list of amazingly awesome Erlang libraries, resources and shiny thing 
     - [Screencasts](#screencasts)
 - [Other Awesome Lists](#other-awesome-lists)
 - [Contributing](#contributing)
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for Erlang/OTP development workflow orchestration, automated code review, and multi-agent coordination. MIT licensed.
 
 ## Package Management
 *Libraries and tools for package and dependency management.*
