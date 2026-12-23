@@ -157,6 +157,7 @@ A curated list of amazingly awesome Erlang libraries, resources and shiny thing 
 *Libraries and tools for working with actors and such.*
 
 * [poolboy](https://github.com/devinus/poolboy) - A hunky Erlang worker pool factory.
+* [poolboy_continued](https://github.com/akdilsiz/poolboy-continued) - Maintained fork of poolboy that stays up when a worker cannot start.
 
 ## Date and Time
 *Libraries for working with dates and times.*
